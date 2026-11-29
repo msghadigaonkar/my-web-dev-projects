@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+}
+
+
+.btn{
+    padding: 15px;
+    margin: 3px;
+    border-radius: 16px;
+    background-color: rgb(63, 63, 63);
+    color: white;
+    cursor: pointer;
+}
+.container{
+    background-color: black;
+    height: 60vh;
+    width: 65vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 55px;
+    margin-top: 30px;
+     max-width: 230px;
+     position: relative;
+}
+.container row{
+    font-size: 12px;
+    font-weight: bold;
+       
+}
+.res{
+    color: white;
+    position: absolute;
+    top: 12px;
+    font-size: 23px;
+    font-weight: bold;
+}

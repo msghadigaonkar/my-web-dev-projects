@@ -1,0 +1,51 @@
+.sect-color {
+  background: linear-gradient(to right,
+      rgba(247, 121, 125, 0.9),
+      /* #f7797d with 50% opacity */
+      rgba(251, 215, 134, 0.9),
+      /* #FBD786 with 50% opacity */
+      rgba(198, 255, 221, 0.9)
+      /* #C6FFDD with 50% opacity */
+    );
+  background: linear-gradiet(to right9 rgba(247, 121, 125, 0.9),
+      /* #f7797d with 30% opacity */
+      rgba(251, 215, 134, 0.9),
+      /* #FBD786 with 30% opacity */
+      rgba(198, 255, 221, 0.9)
+      /* #C6FFDD with 30% opacity */
+    );
+}
+
+.nav-color {
+  background: #b92b27;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #1565C0, #b92b27);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, #1565C0, #b92b27);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+.body-color {
+  /* Darker gradient version */
+  background: #A8E6C2;
+  /* fallback for old browsers */
+  background: -webkit-linear-gradient(to right, #d35c67, #E6C76B, #A8E6C2);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, #d35c67, #E6C76B, #A8E6C2);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+.file-style {
+  height: 100px;
+  width: 130px;
+  margin: 50px 0 30px 10px;
+  overflow: hidden;
+  background-image: url("yellow\ file.jpg");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 6px 10px 8px rgba(0, 0, 0, 0.1);
+  padding: 13px;
+  border-radius: 23px;
+}

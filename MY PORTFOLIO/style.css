@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+body {
+  max-height: 100vh;
+}
+
+.nav-bar {
+  background: linear-gradient(135deg, #7f00ff, #00c6ff);
+  color: white;
+  height: 98px;
+  width: 100%;
+  position: fixed;
+  z-index: 1000;
+  top: 0;
+
+
+}
+.nav-bar ul li a {
+  text-decoration: none;
+  color: inherit;        /* li ka color follow kare */
+  display: block;        /* pura li clickable */
+  padding: 10px 20px;    /* click area bada */
+}
+#about, #learn, #portfolio, #contact {
+  scroll-margin-top: 110px;
+}
+
+
+.nav-bar>ul:not(.sidebar) {
+  height: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style-type: none;
+  font-family: sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+
+}
+
+.nav-bar ul li ,
+.insta,
+.lnk {
+  cursor: pointer;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-bar ul li:hover {
+  color: #bdbdbd;
+  opacity: 0.7;
+}
+
+.nav-bar ul .insta:hover {
+  color: #bdbdbd;
+  opacity: 0.7;
+}
+
+.nav-bar ul .lnk:hover {
+  color: #bdbdbd;
+  opacity: 0.7;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 40px;
+  float: left;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  /* makes it a circle */
+  background-color: white;
+  border: 2px solid rgb(242, 235, 235);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 20px;
+  color: black;
+  font-family: cursive;
+  margin-top: 3px;
+}
+
+.logo-text {
+  font-size: 17px;
+  padding: ;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.logo-text:hover {
+  color: #bdbdbd;
+  opacity: 0.7;
+}
+
+.insta i {
+  height: 30px;
+
+}
+
+/* sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 999;
+  height: 95vh;
+  background: rgb(203, 203, 203);
+  box-shadow: -10px 0 10px #a09f9f;
+  width: 256px;
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 23px;
+  list-style-type: none;
+  font-family: sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 17px;
+}
+
+.hamb {
+  display: none;
+}
+
+@media (max-width:756px) {
+  .hidden {
+    display: none;
+  }
+
+  .hamb {
+    display: flex;
+
+  }
+
+
+}
+
+@media (max-width:400px) {
+  .sidebar {
+
+    align-items: center;
+    width: 100%;
+  }
+}
+
+/* styling for intro section */
+.intro-sect {
+  display: flex;
+  position: relative;
+  min-height: 100vh;
+  align-items: center;
+  padding: 0 8%;
+  background: #f8f5f5;
+   margin-top: 98px;
+   box-shadow: -10px 0 10px rgb(213, 207, 207);
+}
+
+.img {
+  height: 250px;
+  width: 250px;
+  border: 2px solid black;
+  border-radius: 120px;
+  background-image: url(".jpeg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  top: 80px;
+
+}
+
+.hero-content {
+  height: 40vh;
+  width: 50vw;
+  position: absolute;
+  right: 0;
+  top: 80px;
+  padding: 23px;
+  animation: fadeUp 1s ease forwards;
+}
+
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 span {
+  background: linear-gradient(135deg, #7f00ff, #00c6ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 4s ease infinite;
+}
+
+.hero-content h2 {
+  font-size: 28px;
+  color: #303030;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 23px;
+  max-width: 500px;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* animation for text */
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* chatgpt */
+@media (max-width: 825px) {
+
+  .intro-sect {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  .img {
+    position: static;   /* VERY IMPORTANT */
+    margin-bottom: 25px;
+  }
+
+  .hero-content {
+    position: static;   /* VERY IMPORTANT */
+    width: 100%;
+    height: auto;
+    padding: 0 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content h2 {
+    font-size: 22px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+}
+
+/* section divider */
+
+.section-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 80px 0 60px;
+  color: #919191;
+  font-size: 23px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  text-decoration: none !important;
+
+}
+
+
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  flex: 1;
+  height: 1.5px;
+  background: #acacac;
+}
+
+.section-divider::before {
+  margin-right: 20px;
+}
+
+.section-divider::after {
+  margin-left: 20px;
+}
+
+/* section 2card container */
+.skills-section {
+  padding: 80px 8%;
+  background: #f8f5f5;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+.skill-card {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+
+
+
+
+
+  border-radius: 20px;
+  padding: 35px 25px;
+  text-align: center;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.4s ease;
+  
+}
+.skill-card i {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #00c6ff;
+}
+
+.skill-card h3 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.skill-card p {
+  font-size: 23px;
+  line-height: 1.6;
+  color: #c9cedd;
+  font-weight: 600;
+  text-shadow: #acacac;
+}
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 198, 255, 0.25);
+}
+
+/* footer styling */
+.main-footer {
+  padding: 40px 0;
+  background: whitesmoke;
+  border-top: 1px solid #c5c4c4;
+  margin-top: 33px;
+  box-shadow: #000000;
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 8%;
+}
+
+.footer-content p {
+  font-size: 17px;
+  color: #1f1e1e;
+  letter-spacing: 1px;
+}
+
+.footer-social i {
+  margin-left: 18px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social i:hover {
+  transform: translateY(-4px);
+  color: #7f00ff;
+}
+.main-footer {
+  animation: fadeUp 0.6s ease;
+}

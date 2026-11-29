@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    color: black;
+    background-color: #e2e2e2;
+      
+
+}
+
+.header {
+    height: 150px;
+
+    text-align: center;
+    padding: 23px;
+    margin: 23px;
+    margin-top: 120px;
+
+}
+
+.header h1 {
+    text-align: center;
+    font-size: 4rem;
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 3px;
+    margin-top: 13px;
+    color: rgb(37, 25, 74);
+
+}
+
+.header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+    color: rgb(60, 59, 59);
+}
+
+/* social-section */
+.social-sect {
+    height: 450px;
+    padding: 23px;
+    margin: 23px;
+    border: 2px solid rgb(249, 249, 249);
+    border-radius: 20px;
+    background-color: #fff;
+     /* display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; */
+}
+
+.social-title {
+    height: 55px;
+
+
+    padding: 23px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    position: relative;
+}
+
+.title-logo {
+    background: linear-gradient(135deg, #7f00ff, #00c6ff);
+    width: 23px;
+    height: 23px;
+    padding: 13px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 5px;
+    left: 10px;
+
+}
+
+.title-logo i {
+    font-size: 23px;
+    color: white;
+    font-weight: bold;
+
+}
+
+.social-title h3 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #111;
+    position: absolute;
+    top: 10px;
+    left: 80px;
+}
+
+.social-title p {
+    margin: 10px 0 0;
+    font-size: 1rem;
+    color: #666;
+    position: absolute;
+    top: 30px;
+    left: 80px;
+}
+
+/* animation for text */
+.header h1,
+p {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* for header */
+@media (max-width: 480px) {
+    .header {
+        height: 190px;
+        padding: 9px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+        margin-top: 0px;
+    }
+}
+
+.social-icons {
+    height: 290px;
+    ;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    padding: 23px;
+
+
+}
+
+.icon {
+    height: 100px;
+    width: 50%;
+    border: 2px solid rgb(244, 244, 244);
+    border-radius: 25px;
+    padding: 13px;
+    margin: 13px;
+    background-color: #e2e2e2;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+    display: grid;
+    place-items: center;
+    transition: box-shadow 0.3s ease;
+
+}
+
+.icon img {
+    width: 100px;
+    height: 100px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* animation for icons */
+
+
+.icon img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+.icon:hover {
+    box-shadow: 0 0 20px rgba(0, 150, 255, 0.4);
+}
+
+/* responsive for social section */
+@media (max-width: 480px) {
+
+    .social-sect {
+        height: 100vh;
+        padding: ;
+
+    }
+
+    .social-icons {
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        align-items: center;
+        align-content: center;
+    }
+
+}
+
+/* styling for response messg */
+
+.mesg {
+    height: 200px;
+    margin: 23px;
+    padding: 23px;
+    border-radius: 20px;
+    background: #3F5EFB;
+    color: #fff;
+    background: radial-gradient(circle, rgba(63, 94, 251, 1) 5%, rgba(158, 82, 178, 1) 50%, rgba(252, 70, 107, 1) 92%);
+}
+.mesg h1{
+    padding: 13px;
+    
+
+}
+.mesg p{
+    padding: 13px;
+    font-size: 1.2rem;
+}
+.mesg .p i{
+    font-size: 13px;
+    color: #fff;
+ 
+}
+
+@media (max-width: 480px){
+    .mesg {
+        height: auto;
+        text-align: center;
+    }
+}
+
+/* styling for form section */ 
+
+.form-sect{
+    height: max-content;
+ 
+    margin: 33px;
+    padding: 23px;
+   
+}
+.frm{
+   border-radius: 20px;
+    padding: 23px;
+    font-size: 23px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    margin: 33px;
+    box-shadow: 10px -10px 30px rgba(0,0,0,0.1);
+
+    justify-content: center;
+   
+}
+.frm input,textarea{
+    height: 50px;
+    border-radius: 20px;
+    padding: 13px;
+    background-color: #e2e2e2;
+    border: 2px solid rgb(200, 200, 200);
+    border: none;
+}
+button{
+    height: 50px;
+    border-radius: 20px;
+    padding: 13px;
+    color: #fff;
+    background: #3F5EFB;
+background: radial-gradient(circle, rgba(63, 94, 251, 1) 4%, rgba(252, 70, 107, 1) 89%);
+    cursor: pointer;
+    gap: 13px;
+    font-weight: bold;
+    font-size: 17px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}

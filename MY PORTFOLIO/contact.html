@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact me</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="nav-bar">
+        <div class="logo-container">
+            <div class="logo">MS</div>
+            <div class="logo-text">Profile</div>
+        </div>
+        <ul class="sidebar">
+            <li onclick="hidesidebar()"><a href="javascript:void(0)"><svg xmlns="http://www.w3.org/2000/svg"
+                        height="40px" viewBox="0 -960 960 960" width="40px" fill="#1f1f1f">
+                        <path
+                            d="m249-207-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+                    </svg></a></li>
+            <li><a href="about.html">About</a></li>
+          
+            <li><a href="project.html">Project</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="resume.html">Resume</a></li>
+
+            <li class="social-icon">
+                <i class="fa-brands fa-instagram fa-2x"></i>
+            </li>
+
+            <li class="social-icon">
+                <i class="fa-brands fa-linkedin-in fa-2x"></i>
+            </li>
+
+
+
+
+
+        </ul>
+        <ul class="">
+            <li class="hidden"><a href="about.html">About</a></li>
+            <li class="hidden"><a href="project.html">Project</a></li>
+            <li class="hidden"><a href="contact.html">Contact</a></li>
+            <li class="hidden"><a href="resume.html">Resume</a></li>
+
+            <li class="social-icon hidden">
+                <i class="fa-brands fa-instagram fa-2x"></i>
+            </li>
+
+            <li class="social-icon hidden">
+                <i class="fa-brands fa-linkedin-in fa-2x"></i>
+            </li>
+
+
+            <li class="hamb" onclick="showsidebar()">
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="55px"
+                        fill="#fff">
+                        <path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                    </svg>
+                </a>
+            </li>
+
+
+        </ul>
+
+
+    </div>
+    <div class="header">
+        <h1>Get in Touch
+        </h1>
+        <p>Have a question or want to work together? Feel free to reach out and I'll get back to you as soon as
+            possible.</p>
+
+    </div>
+    <div class="social-sect">
+        <div class="social-title">
+            <div class="title-logo"><i class="fa-regular fa-message message-icon"></i>
+            </div>
+            <h3>Let's Connect</h3><br>
+            <p>Find me on social media</p>
+        </div>
+        <div class="social-icons">
+            <div class="icon"><a href="https://www.instagram.com/msghadigaonkar07?igsh=Z2Y1NG93ZHZyb2Jj"><img
+                        src="instareal.png" alt="insta"></a></div>
+            <div class="icon"><a href="https://www.linkedin.com/in/megh-ghadigaonkar-701254258/"><img
+                        src="linkedinreal.png" alt="linkedin"></a></div>
+            <div class="icon"><a href="mailto:ghadigaonkarmegh@gmail.com"><img src="gmailreal.png" alt="gmail"></a>
+            </div>
+            <div class="icon"><a href="https://github.com/msghadigaonkar"><img src="github.png" alt="github"></a>
+            </div>
+        </div>
+
+    </div>
+    <div class="mesg">
+        <h1>Quick Response</h1>
+        <p>I typically respond to messages within 24 hours. For urgent inquiries, feel free to reach out via LinkedIn or
+            Gmail.</p>
+        
+       <p><i class="fa-regular fa-envelope"></i> msghadigaonkar07@gmail.com</p>
+    </div>
+
+    <div class="form-sect" >
+        <div class="frm-title">
+           
+        </div>
+        <form action="" class="frm" id="contact-form">
+            <label for="name">Your Name:-</label><br>
+            <input type="text" name="name" id="" placeholder="John de"><br>
+            <label for="email">Your Email:-</label><br>
+            <input type="email" name="email" id="" placeholder="john@example.com"><br>
+            <label for="message">Your Message:-</label><br>
+            <textarea name="message" id="" cols="30" rows="10"
+                placeholder="Tell me about your project or inquiry"></textarea><br>
+            <button type="submit" value="Send message"><i class="fa-regular fa-paper-plane"></i>   Send Message</button>
+
+        </form>
+
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script>
+
+        (function () {
+            emailjs.init("dtY3WVoa8l3XSC5b8"); // PUBLIC KEY
+        })();
+    </script>
+    <script src="script.js"></script>
+
+    <script src="contact.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "quiz-app-landing",
+  "version": "1.0.0",
+  "description": "Landing page for Quiz App",
+  "scripts": {
+    "start": "live-server --port=3000"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

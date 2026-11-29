@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome to Ms portfolio site</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="nav-bar">
+            <div class="logo-container">
+                <div class="logo">MS</div>
+                <div class="logo-text">Profile</div>
+            </div>
+            <ul class="sidebar">
+                <li onclick="hidesidebar()"><a href="javascript:void(0)"><svg xmlns="http://www.w3.org/2000/svg"
+                            height="40px" viewBox="0 -960 960 960" width="40px" fill="#1f1f1f">
+                            <path
+                                d="m249-207-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+                        </svg></a></li>
+                <li><a href="about.html">About</a></li>
+                <!-- <li><a href="#learn">Learn</a></li> -->
+                <li><a href="project.html">Project</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+
+                <li class="social-icon">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="social-icon">
+                    <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                </li>
+
+
+
+
+
+            </ul>
+            <ul class="">
+                <li class="hidden"><a href="about.html">About</a></li>
+                <!-- <li class="hidden"><a href="#learn">Learn</a></li> -->
+                <li class="hidden"><a href="project.html">Project</a></li>
+                <li class="hidden"><a href="contact.html">Contact</a></li>
+                <li class="hidden"><a href="resume.html">Resume</a></li>
+
+                <li class="social-icon hidden">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="social-icon hidden">
+                    <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                </li>
+
+
+                <li class="hamb" onclick="showsidebar()">
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="55px"
+                            fill="#fff">
+                            <path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                        </svg>
+                    </a>
+                </li>
+
+
+            </ul>
+
+
+        </div>
+
+    </header>
+    <section>
+        <div class="intro-sect">
+            <div class="img"></div>
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Hi, I'm <span>MS</span></h1>
+                    <h2 class="typewriter">Frontend Developer</h2>
+                    <p>
+                        I’m a Computer Science student passionate about building
+                        clean and responsive web interfaces.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="section-divider">
+            <span>WHAT I BRING TO THE TABLE</span>
+        </div>
+        <section class="skills-section">
+
+            <div class="cards-container">
+
+                <div class="skill-card">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Frontend Development</h3>
+                    <p>
+                        HTML, CSS, JavaScript<br>
+                        Responsive Design<br>
+                        Flexbox & Grid
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fa-solid fa-gear"></i>
+                    <h3>Tools & Tech</h3>
+                    <p>
+                        Git & GitHub<br>
+                        VS Code<br>
+                        Browser DevTools
+                    </p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fa-solid fa-rocket"></i>
+                    <h3>Currently Learning</h3>
+                    <p>
+                        React.js<br>
+                        Node.js<br>
+                        APIs & Async JS
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </section>
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>© 2026 MS · Frontend Developer</p>
+
+            <div class="footer-social">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-github"></i>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

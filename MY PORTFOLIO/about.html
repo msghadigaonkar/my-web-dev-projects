@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <!-- navbar start -->
+        <div class="nav-bar">
+            <div class="logo-container">
+                <div class="logo">MS</div>
+                <div class="logo-text">Profile</div>
+            </div>
+            <ul class="sidebar">
+                <li onclick="hidesidebar()"><a href="javascript:void(0)"><svg xmlns="http://www.w3.org/2000/svg"
+                            height="40px" viewBox="0 -960 960 960" width="40px" fill="#1f1f1f">
+                            <path
+                                d="m249-207-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+                        </svg></a></li>
+                <li><a href="about.html">About</a></li>
+                <!-- <li><a href="#learn">Learn</a></li> -->
+                <li><a href="project.html">Project</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+
+                <li class="social-icon">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="social-icon">
+                    <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                </li>
+
+
+
+
+
+            </ul>
+            <ul class="">
+                <li class="hidden"><a href="about.html">About</a></li>
+                <!-- <li class="hidden"><a href="#learn">Learn</a></li> -->
+                <li class="hidden"><a href="project.html">Project</a></li>
+                <li class="hidden"><a href="contact.html">Contact</a></li>
+                <li class="hidden"><a href="resume.html">Resume</a></li>
+
+                <li class="social-icon hidden">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="social-icon hidden">
+                    <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                </li>
+
+
+                <li class="hamb" onclick="showsidebar()">
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="55px"
+                            fill="#fff">
+                            <path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                        </svg>
+                    </a>
+                </li>
+
+
+            </ul>
+
+
+        </div>
+
+        <!-- navbar end -->
+    </header>
+
+    <!-- hero-section start -->
+    <div class="hero-sect">
+        <div class="intro">
+            <div class="profile"></div>
+            <div class="text">
+                <h1><i class="fa-solid fa-code"></i> Sarvesh Ghadigaonkar</h1>
+                <h3>Frontend Web Developer</h3>
+                <p>Passionate about creating beautiful, responsive, and user-friendly web experiences</p>
+            </div>
+        </div>
+        <div class="content">
+            <p>Hello! I'm a dedicated web developer with a passion for building modern, scalable web applications. My
+                journey in web development started with curiosity and has evolved into a commitment to crafting elegant
+                solutions to complex problems. I specialize in creating responsive, accessible, and performant websites
+                that deliver exceptional user experiences. With expertise in both frontend and backend technologies, I
+                bring ideas to life through clean code and thoughtful design.</p>
+
+        </div>
+        <div class="social">
+            <button><a href="" alt="github"><i class="fa-brands fa-github"></i></a></button>
+            <button><a href="" alt="linkedin"><i class="fa-brands fa-linkedin-in"></i></a></button>
+            <button><a href="" alt="gmail"><i class="fa-regular fa-envelope"></i></a></button>
+        </div>
+    </div>
+
+    <!-- hero-section end -->
+    <!-- skil section start -->
+    <div class="skil-sect">
+        <div class="skil-intro">
+            <span>My Skils</span>
+
+        </div>
+        <div class="skil-text">
+            <p>A comprehensive toolkit for building modern web applications</p>
+        </div>
+
+
+        <div class="skil_card_container">
+
+            <div class="skil-card lang">
+                <div class="card-head">
+                    <h1><i class="fa-solid fa-code icon"></i> Languages Known</h1>
+                </div>
+                <div class="elements">
+                    <div>JavaScript</div>
+                    <div>Html</div>
+                    <div>CSS</div>
+                    <div>Python</div>
+                    <div>TypeScript</div>
+                </div>
+
+            </div>
+            <div class="skil-card framework">
+                <div class="card-head">
+                    <h1><i class="fa-solid fa-cube icon"></i> Frameworks
+                    </h1>
+                </div>
+                <div class="elements">
+                    <div>React</div>
+                    <div>Vue.js</div>
+                    <div>Angular</div>
+                    <div>tailwind css</div>
+                    <div>express.js</div>
+                </div>
+
+            </div>
+            <div class="skil-card tool">
+                <div class="card-head">
+                    <h1><i class="fa-solid fa-screwdriver-wrench icon"></i> Tools Known</h1>
+                </div>
+                <div class="elements">
+                    <div>Git & GitHub</div>
+                    <div>VS Code</div>
+                    <div>Figma</div>
+                    <div>Chrome DevTools</div>
+                    <div>Postman</div>
+                </div>
+
+            </div>
+            <div class="skil-card other">
+                <div class="card-head">
+                    <h1><i class="fa-regular fa-face-smile icon"></i> Others</h1>
+                </div>
+                <div class="elements">
+                    <div>quick learner</div>
+                    <div>problem solver</div>
+                    <div>adaptability</div>
+                    <div>communication</div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <!-- skil section end -->
+    <div class="services-sect">
+        <div class="skil-intro">
+            <div>What I Do</div>
+
+        </div>
+        <div class="skil-text">
+            <p>Specialized services to bring your digital vision to life</p>
+        </div>
+
+        <div class="service-card-container">
+            <div class="service-card ">
+                <div class="service-icon first"><i class="fa-solid fa-mobile-screen "></i></div>
+                <h1>Responsive Web Design</h1>
+                <p>Creating beautiful, mobile-first designs that work seamlessly across all devices and screen sizes.
+                </p>
+            </div>
+            <div class="service-card ">
+                <div class="service-icon second"><i class="fa-solid fa-code"></i></div>
+                <h1>Frontend Development</h1>
+                <p>Building interactive and dynamic user interfaces using the latest frontend technologies and
+                    frameworks.</p>
+            </div>
+            <div class="service-card ">
+                <div class="service-icon third"><i class="fa-solid fa-palette"></i></div>
+                <h1>UI Implementation</h1>
+                <p>Transforming designs into pixel-perfect, accessible, and performant web applications.</p>
+            </div>
+            <div class="service-card ">
+                <div class="service-icon fourth"><i class="fa-solid fa-bolt"></i></div>
+                <h1>Website Optimization</h1>
+                <p>Enhancing performance, speed, and SEO to deliver the best possible user experience.</p>
+            </div>
+        </div>
+    </div>
+    <div class="education-sect">
+        <div class="skil-intro ">
+            <i class="fa-solid fa-graduation-cap "></i>
+            <div>Education Journey</div>
+
+        </div>
+        <div class="skil-text">
+            <p>My academic background and continuous learning path</p>
+        </div>
+
+        <div class="edu-conntainer">
+            <div class="edu-card higher-edu">
+                <h1>Bachelor's in Computer Science</h1>
+                <p class="date"><i class="fa-solid fa-calendar"></i>2025-27</p>
+                <p class="uni">Mumbai University</p>
+                <p class="para">Specialized in web technologies, software engineering, and database systems.</p>
+            </div>
+            <div class="edu-card highSec-edu">
+                <h1>Higher Secondary (12th)</h1>
+                <p class="date"><i class="fa-solid fa-calendar"></i>2023-24</p>
+                <p class="uni">Kankavli College Kankavli</p>
+                <p class="para">Focused on Science stream with Computer Science as the main subject.</p>
+            </div>
+            <div class="edu-card sec-edu">
+                <h1>Secondary (10th)</h1>
+
+                <p class="date"><i class="fa-solid fa-calendar"></i>2022-23</p>
+                <p class="uni">Janta Vidya Mandir Trimbak (Malvan)</p>
+                <p class="para">Completed with distinction in Mathematics and Science subjects.</p>
+            </div>
+        </div>
+        <div class="download-sec">
+            <h1>Download docuements
+            </h1>
+            <p>Access my academic records and professional certifications</p>
+            <div class="doc-card one doc-info" data-file="Manohar_Ghadigaonkar_Resume.pdf">
+
+                <div class="doc-logo"><i class="fa-regular fa-file-lines"></i></div>
+                <h1>10th Marksheet</h1>
+                <p>10th Grade Certificate</p>
+                <div class="download"><a href="Manohar_Ghadigaonkar_Resume.pdf" download class="download-btn"  title="Download"><i class="fa-regular fa-circle-down"></i></a></div>
+            </div>
+            <div class="doc-card two doc-info" data-file="Manohar_Ghadigaonkar_Resume.pdf">
+                <div class="doc-logo"><i class="fa-regular fa-file-lines"></i></div>
+                <h1>12th Marksheet</h1>
+                <p>12th Grade Certificate</p>
+                <div class="download"><a href="Manohar_Ghadigaonkar_Resume.pdf" download class="download-btn"  title="Download"><i class="fa-regular fa-circle-down"></i></a></div>
+            </div>
+            <div class="doc-card three doc-info" data-file="Manohar_Ghadigaonkar_Resume.pdf">
+                <div class="doc-logo"><i class="fa-regular fa-file-lines"></i></div>
+                <h1>Certificates</h1>
+                <p>Professional Certificate</p>
+                <div class="download"><a href="Manohar_Ghadigaonkar_Resume.pdf" download class="download-btn"  title="Download"><i class="fa-regular fa-circle-down"></i></a></div>
+                 
+            </div>
+            <div class="doc-ver"><i class="fa-solid fa-medal"></i> All documents are verified and authenticated </div>
+            </div>
+            
+            
+
+        
+
+        <div class="contact">
+            <h1>Let's Build Something Amazing Together</h1>
+            <p>Have a project in mind? I'm always excited to collaborate on innovative </p>
+                <p>ideas and bring them to life.</p>
+            <button><a href="contact.html">Contact Me <i class="fa-regular fa-paper-plane"></i><i></i></a></button>
+        </div>
+
+
+
+     
+    <footer class="main-footer"> 
+        <div class="footer-content">
+            <p>© 2026 MS · Frontend Developer</p>
+
+            <div class="footer-social">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+                <i class="fa-brands fa-github"></i>
+            </div>
+        </div>
+
+
+    </footer> 
+    <script src="about.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

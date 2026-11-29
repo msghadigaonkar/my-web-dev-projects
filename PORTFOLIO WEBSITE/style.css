@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+.nav-bar {
+    display: flex;
+    height: 12vh;
+    width: 100vw;
+    background-color: rgb(138, 138, 208);
+    justify-content: space-evenly;
+    position: fixed;
+    padding: 8px;
+    z-index: 1000;
+    /*nav bar ko overlap hone se bachata hai*/
+    top: 0px;
+
+}
+
+.right ul {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    margin-top: 12px;
+
+}
+
+.right ul li {
+    list-style-type: none;
+    margin: 8px 13px;
+    color: #fff;
+    font-family: sans-serif;
+
+}
+.right ul a {
+    list-style-type: none;
+    margin: 8px 13px;
+    color: #fff;
+    font-family: sans-serif;
+    text-decoration: none;
+
+}
+
+.left {
+    margin-top: 8px;
+    font-size: 27px;
+    position: relative;
+}
+
+.my-logo {
+    height: 50px;
+    width: 50px;
+    border-radius: 40px;
+    background-image: url("myy_logoo.jpg");
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 5px;
+    bottom: 8px;
+    left: 7px;
+
+}
+
+.my-logo p {
+    font-weight: 800;
+    color: #fff;
+    margin: 30px 0 3px 57px;
+    font-family: "Jost", sans-serif;
+    ;
+}
+
+.hero-sect {
+    display: flex;
+    height: 50vh;
+    max-width: 100vw;
+    /* background-color: bisque; */
+    margin: 120px 33px 0 33px;
+    border-radius: 20px;
+    padding: 13px;
+    position: relative;
+    justify-content: space-between;
+}
+
+.prof {
+    height: 169px;
+    width: 169px;
+    background-image: url("myy_logoo.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 80px;
+    margin: 35px 0 17px 40px;
+    border: 2px solid #fff;
+}
+
+
+.main {
+    height: 40vh;
+    width: 90;
+    background-color: rgb(98, 170, 125);
+    display: flex;
+    justify-content: space-evenly;
+    margin: 33px 85px 33px 85px;
+    border-radius: 33px;
+    position: relative;
+}
+.main p{
+    font-size: 23px;
+    font-weight: 700;
+    font-family: sans-serif;
+    padding: 15px;
+    position: absolute;
+    bottom: 40px;
+    margin-left: 10px;
+    
+    
+}
+
+
+.footer {
+    margin-top: 20px;
+}
+
+.foot_1 {
+    height: 20px;
+    background-color: #344494;
+    text-align: center;
+    padding: 15px;
+    color: #fff;
+}
+
+.foot_2 {
+    height: 200px;
+    background-color: rgb(59, 59, 102);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 13px;
+    color: white;
+}
+
+.foot_2 ul li {
+    list-style-type: none;
+    margin-top: 2px;
+    padding: 5px;
+    color: white;
+}
+
+.foot_3 {
+    height: 70px;
+    background-color: black;
+    text-align: center;
+    padding: 23px;
+    color: white;
+}
+
+.copyrights {
+    height: 15px;
+    background-color: rgb(21, 21, 21);
+    padding: 23px;
+    text-align: center;
+    color: white;
+}
+/* Animation for text */

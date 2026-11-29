@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="resume.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="navbar.css">
+</head>
+<body>
+    <!-- navbar -->
+     <div class="nav-bar">
+            <div class="logo-container">
+                <div class="logo">MS</div>
+                <div class="logo-text">Profile</div>
+            </div>
+            <ul class="sidebar">
+                <li onclick="hidesidebar()"><a href="javascript:void(0)"><svg xmlns="http://www.w3.org/2000/svg"
+                            height="40px" viewBox="0 -960 960 960" width="40px" fill="#1f1f1f">
+                            <path
+                                d="m249-207-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z" />
+                        </svg></a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="project.html">Project</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+
+                <li class="social-icon">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="social-icon">
+                    <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                </li>
+
+
+
+
+
+            </ul>
+            <ul class="">
+                <li class="hidden"><a href="about.html">About</a></li>
+             
+                <li class="hidden"><a href="project.html">Project</a></li>
+                <li class="hidden"><a href="contact.html">Contact</a></li>
+                <li class="hidden"><a href="resume.html">Resume</a></li>
+
+                <li class="social-icon hidden">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="social-icon hidden">
+                    <i class="fa-brands fa-linkedin-in fa-2x"></i>
+                </li>
+
+
+                <li class="hamb" onclick="showsidebar()">
+                    <a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="55px"
+                            fill="#fff">
+                            <path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                        </svg>
+                    </a>
+                </li>
+
+
+            </ul>
+
+
+        </div>
+
+
+
+   <!-- navbar-end -->
+  <section class="resume-section">
+
+
+  <div class="resume-container">
+
+    <iframe 
+      src="Manohar_Ghadigaonkar_Resume.pdf"
+      class="resume-frame"
+      title="Resume">
+    </iframe>
+
+    <!-- Full screen icon -->
+    <a href="Manohar_Ghadigaonkar_Resume.pdf" 
+       target="_blank" 
+       class="fullscreen-btn">
+
+      <i class="fa-solid fa-up-right-and-down-left-from-center"></i>
+      <span class="tooltip">View Full Screen</span>
+
+    </a>
+
+  </div>
+  <div class="resume-actions">
+  <a href="Manohar_Ghadigaonkar_Resume.pdf" download class="download-btn">
+    Download Resume
+  </a>
+</div>
+
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>

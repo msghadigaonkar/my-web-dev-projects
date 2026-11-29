@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick="hidesidebar()"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#1f1f1f"><path d="m249-207-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg></a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Learn</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Menu</a></li>
+            
+
+        </ul>
+        <ul>
+            <li class="hideondevice"><a href="#">Home</a></li>
+            <li class="hideondevice"><a href="#">About</a></li>
+            <li class="hideondevice"><a href="#">Learn</a></li>
+            <li class="hideondevice"><a href="#">Contact</a></li>
+            <li class="hideondevice"><a href="#">Menu</a></li>
+
+            <li class="hamb" onclick="showsidebar()"><a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="55px"
+                        fill="#fff">
+                        <path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z" />
+                    </svg>
+                </a>
+            </li>
+        </ul>
+    </nav>
+<script src="script.js"></script>
+</body>
+
+</html>

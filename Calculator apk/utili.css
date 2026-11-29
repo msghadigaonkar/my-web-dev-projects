@@ -1,0 +1,14 @@
+.text-center{
+    text-align: center;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.blu{
+    background-color: rgb(123, 123, 223);
+}
+.liblu{
+    background-color: rgb(67, 126, 209);
+}

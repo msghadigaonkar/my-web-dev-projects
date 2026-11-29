@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Personal Finance Tracker</h1>
+
+    <!-- Summary -->
+    <div class="summary">
+      <div class="card">
+        <h3>Total Income</h3>
+        <p class="income">₹0</p>
+      </div>
+      <div class="card">
+        <h3>Total Expense</h3>
+        <p class="expense">₹0</p>
+      </div>
+      <div class="card">
+        <h3>Balance</h3>
+        <p class="balance">₹0</p>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="form-section">
+      <h2>Add Transaction</h2>
+      <form>
+        <input class="descript_input" type="text" placeholder="Description" />
+        <input class="amt" type="number" placeholder="Amount" />
+        <select class="select">
+          <option value="">Type</option>
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        <input class="date" type="date" />
+        <button type="button" class="add_btn">Add</button>
+      </form>
+    </div>
+
+    <!-- Table -->
+    <div class="table-section" id="transactionsSection" style="display:none;">
+      <h2>Transactions</h2>
+      <table>
+        <thead>
+          <tr>
+            <th class="data head">Description</th>
+            <th class="data head">Amount</th>
+            <th class="data head">Type</th>
+            <th class="data head">Date</th>
+          </tr>
+        </thead>
+        <tbody class="tbody">
+          <tr>
+            <td  class="data" data-label="Description"></td>
+            <td  class="data" data-label="Amount"></td>
+            <td  class="data" data-label="Type" class="type-income"></td>
+            <td  class="data" data-label="Date"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+<script src="script.js"></script>
+</body>
+
+</html>

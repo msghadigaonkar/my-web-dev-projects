@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <body>
+        <!-- index.html -->
+        <header class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <!-- SVG: QuizApp Horizontal Logo -->
+                    <svg width="180" height="48" viewBox="0 0 180 48" xmlns="http://www.w3.org/2000/svg"
+                        class="quiz-logo-horizontal">
+                        <!-- Icon -->
+                        <rect x="0" y="0" width="48" height="48" rx="12" fill="#4A6CF7" />
+                        <path
+                            d="M14 18C14 13.58 17.58 10 22 10H26C30.42 10 34 13.58 34 18C34 20.88 32.52 23.44 30.04 24.62C29.08 25.08 28.5 26.02 28.5 27.06V28H19.5V27.06C19.5 26.02 18.92 25.08 17.96 24.62C15.48 23.44 14 20.88 14 18Z"
+                            fill="white" />
+                        <circle cx="24" cy="38" r="3.2" fill="white" />
+
+                        <!-- Text -->
+                        <text x="60" y="30" font-size="22" font-weight="700" font-family="Arial, sans-serif"
+                            fill="#333">
+                            QuizApp
+                        </text>
+                    </svg>
+
+                </div>
+
+                <!-- Hamburger Button -->
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
+                    aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+
+                <!-- Navigation Menu -->
+                <nav id="nav-menu" class="nav-menu" aria-hidden="true">
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#download">Download</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+        </header>
+        <!-- index.html: Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container">
+
+                <!-- Left Content -->
+                <div class="hero-text">
+                    <h1 class="hero-title">Test Your Knowledge with QuizApp</h1>
+                    <p class="hero-subtext">
+                        Fun, fast and interactive quizzes designed to boost your skills instantly.
+                    </p>
+
+                    <button id="ctaBtn" class="hero-cta">Start Quiz Now</button>
+                </div>
+
+                
+
+            </div>
+        </section>
+        <section class="features" id="features">
+  <h2 class="features-title">App Features</h2>
+
+  <ul class="features-grid">
+    <!-- Card 1 -->
+    <li class="feature-card">
+      <div class="icon-wrapper">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L2 7l10 5 10-5-10-5zm0 7.5L2 5l10 5 10-5-10 4.5z" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </div>
+      <h3>Smart Quizzes</h3>
+      <p>Auto-generated questions with variety.</p>
+    </li>
+
+    <!-- Card 2 -->
+    <li class="feature-card">
+      <div class="icon-wrapper">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Track Progress</h3>
+      <p>See results instantly.</p>
+    </li>
+
+    <!-- Card 3 -->
+    <li class="feature-card">
+      <div class="icon-wrapper">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <path d="M4 4h16v12H4z" stroke="currentColor" stroke-width="2"/>
+          <path d="M8 20h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Clean UI</h3>
+      <p>Simple and distraction-free.</p>
+    </li>
+
+    <!-- Card 4 -->
+    <li class="feature-card">
+      <div class="icon-wrapper">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+          <path d="M12 3l8 4v6c0 5-8 8-8 8s-8-3-8-8V7l8-4z" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </div>
+      <h3>Secure Data</h3>
+      <p>Your results are safe.</p>
+    </li>
+
+  </ul>
+</section>
+
+
+
+
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
